@@ -2,35 +2,35 @@
 
 Pull requests I've had merged into other people's projects, reviewed and merged by their maintainers.
 
-**53 merged PRs** across **32 organizations** and **38 repositories** with **495.5k** combined GitHub stars.
+**53 merged PRs** across **32 organizations** and **38 repositories** with **497.2k** combined GitHub stars.
 
 ## Merged
 
 | Project | Stars | Pull request | Merged |
 |---|---|---|---|
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 84k | [#6135 fix: avoid blocking the event loop with time.sleep in async load_checkpoint](https://github.com/unslothai/unsloth/pull/6135) | 2026-06-11 |
-| [mem0ai/mem0](https://github.com/mem0ai/mem0) | 70.5k | [#5302 fix: replace mutable default arguments with `None` sentinels (B006)](https://github.com/mem0ai/mem0/pull/5302) | 2026-06-04 |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | 43.5k | [#8186 fix: use async Attachment.read() instead of blocking requests.get in Discord client](https://github.com/agno-agi/agno/pull/8186) | 2026-06-01 |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | 43.5k | [#8161 fix: close audio file handle in `OpenAITools.transcribe_audio` (resource leak)](https://github.com/agno-agi/agno/pull/8161) | 2026-06-01 |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | 43.5k | [#8158 fix: replace blocking `time.sleep` with `await asyncio.sleep` in `_async_create_collection_and_scope`](https://github.com/agno-agi/agno/pull/8158) | 2026-05-30 |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | 43.5k | [#8138 cookbook: fix duplicate word typos in image agent and supabase examples](https://github.com/agno-agi/agno/pull/8138) | 2026-05-28 |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 84.8k | [#6135 fix: avoid blocking the event loop with time.sleep in async load_checkpoint](https://github.com/unslothai/unsloth/pull/6135) | 2026-06-11 |
+| [mem0ai/mem0](https://github.com/mem0ai/mem0) | 70.8k | [#5302 fix: replace mutable default arguments with `None` sentinels (B006)](https://github.com/mem0ai/mem0/pull/5302) | 2026-06-04 |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | 43.6k | [#8186 fix: use async Attachment.read() instead of blocking requests.get in Discord client](https://github.com/agno-agi/agno/pull/8186) | 2026-06-01 |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | 43.6k | [#8161 fix: close audio file handle in `OpenAITools.transcribe_audio` (resource leak)](https://github.com/agno-agi/agno/pull/8161) | 2026-06-01 |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | 43.6k | [#8158 fix: replace blocking `time.sleep` with `await asyncio.sleep` in `_async_create_collection_and_scope`](https://github.com/agno-agi/agno/pull/8158) | 2026-05-30 |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | 43.6k | [#8138 cookbook: fix duplicate word typos in image agent and supabase examples](https://github.com/agno-agi/agno/pull/8138) | 2026-05-28 |
 | [psf/black](https://github.com/psf/black) | 42.3k | [#5432 Fix unclosed file handles in Converter.parse_graminit_h/_c](https://github.com/psf/black/pull/5432) | 2026-09-24 |
 | [jax-ml/jax](https://github.com/jax-ml/jax) | 36.8k | [#42430 Keep the non-sampled dimensions in jax.random.choice when no samples are drawn](https://github.com/jax-ml/jax/pull/42430) | 2026-11-12 |
 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | 30k | [#13858 Fix dead isinstance check in `_decorator_infos_for_class()`](https://github.com/pydantic/pydantic/pull/13858) | 2026-09-25 |
 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | 30k | [#13239 Fix docstring typo](https://github.com/pydantic/pydantic/pull/13239) | 2026-06-01 |
 | [marimo-team/marimo](https://github.com/marimo-team/marimo) | 24k | [#9667 feat(file_browser): add filter param for regex and callable filtering](https://github.com/marimo-team/marimo/pull/9667) | 2026-06-01 |
 | [huggingface/peft](https://github.com/huggingface/peft) | 22k | [#3271 DOC: fix adapter_names parameter name in set_requires_grad docstrings](https://github.com/huggingface/peft/pull/3271) | 2026-06-23 |
-| [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | 21.7k | [#6189 Avoid mutable default argument in `process_tool_calls`](https://github.com/pydantic/pydantic-ai/pull/6189) | 2026-07-02 |
-| [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) | 15.4k | [#11761 fix(azure): read Flexible Server log retention from `logfiles.retention_days` (fixes #11757)](https://github.com/prowler-cloud/prowler/pull/11761) | 2026-07-07 |
+| [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | 21.8k | [#6189 Avoid mutable default argument in `process_tool_calls`](https://github.com/pydantic/pydantic-ai/pull/6189) | 2026-07-02 |
+| [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) | 15.5k | [#11761 fix(azure): read Flexible Server log retention from `logfiles.retention_days` (fixes #11757)](https://github.com/prowler-cloud/prowler/pull/11761) | 2026-07-07 |
 | [grokability/snipe-it](https://github.com/grokability/snipe-it) | 15.4k | [#19514 Fixed --force not skipping the PHP version prompt in ldap:troubleshoot](https://github.com/grokability/snipe-it/pull/19514) | 2026-08-19 |
 | [redis/redis-py](https://github.com/redis/redis-py) | 13.7k | [#4345 Fix connection leak in utils.pipeline() on exception](https://github.com/redis/redis-py/pull/4345) | 2026-09-25 |
-| [secdev/scapy](https://github.com/secdev/scapy) | 12.7k | [#5204 sendpfast: report a missing tcpreplay instead of UnboundLocalError](https://github.com/secdev/scapy/pull/5204) | 2026-09-28 |
+| [secdev/scapy](https://github.com/secdev/scapy) | 12.8k | [#5204 sendpfast: report a missing tcpreplay instead of UnboundLocalError](https://github.com/secdev/scapy/pull/5204) | 2026-09-28 |
 | [huggingface/accelerate](https://github.com/huggingface/accelerate) | 10k | [#4051 DOC: document missing parameters in load_accelerator_state, find_executable_batch_size, and send_to_device](https://github.com/huggingface/accelerate/pull/4051) | 2026-06-09 |
 | [xorbitsai/inference](https://github.com/xorbitsai/inference) | 9.7k | [#5055 fix: avoid blocking the event loop in async update_model_type](https://github.com/xorbitsai/inference/pull/5055) | 2026-06-20 |
 | [ogx-ai/ogx](https://github.com/ogx-ai/ogx) | 8.5k | [#6226 fix(vector_stores): finish in-flight expired file batch cleanup on provider shutdown](https://github.com/ogx-ai/ogx/pull/6226) | 2026-11-06 |
 | [MagicStack/asyncpg](https://github.com/MagicStack/asyncpg) | 8.1k | [#1373 Remove the query logger when the query_logger() block raises](https://github.com/MagicStack/asyncpg/pull/1373) | 2026-09-29 |
 | [TagStudioDev/TagStudio](https://github.com/TagStudioDev/TagStudio) | 7.4k | [#1566 fix: decode UTF-8 text previews as UTF-8](https://github.com/TagStudioDev/TagStudio/pull/1566) | 2026-11-13 |
-| [huggingface/huggingface_hub](https://github.com/huggingface/huggingface_hub) | 4.1k | [#4289 [Docs] Document missing parameters in lfs, hf_file_system, and repocard_data](https://github.com/huggingface/huggingface_hub/pull/4289) | 2026-05-28 |
+| [huggingface/huggingface_hub](https://github.com/huggingface/huggingface_hub) | 4.2k | [#4289 [Docs] Document missing parameters in lfs, hf_file_system, and repocard_data](https://github.com/huggingface/huggingface_hub/pull/4289) | 2026-05-28 |
 | [celery/kombu](https://github.com/celery/kombu) | 3.2k | [#2683 Don't mask open errors in the filesystem transport](https://github.com/celery/kombu/pull/2683) | 2026-09-30 |
 | [celery/kombu](https://github.com/celery/kombu) | 3.2k | [#2680 Track unacked Kafka messages per QoS instance](https://github.com/celery/kombu/pull/2680) | 2026-09-30 |
 | [celery/kombu](https://github.com/celery/kombu) | 3.2k | [#2679 fix(azurestoragequeues): scope queue name cache to Connection](https://github.com/celery/kombu/pull/2679) | 2026-09-30 |
@@ -41,25 +41,25 @@ Pull requests I've had merged into other people's projects, reviewed and merged 
 | [galaxyproject/galaxy](https://github.com/galaxyproject/galaxy) | 1.9k | [#24901 [26.0] Leave the revision index out of format2 workflow exports](https://github.com/galaxyproject/galaxy/pull/24901) | 2026-11-16 |
 | [amd/gaia](https://github.com/amd/gaia) | 1.7k | [#7544 docs(privacy): qualify the remaining nothing-leaves-the-PC claims](https://github.com/amd/gaia/pull/7544) | 2026-11-15 |
 | [svinota/pyroute2](https://github.com/svinota/pyroute2) | 1.1k | [#1492 plan9: keep fids per session and inodes per filesystem](https://github.com/svinota/pyroute2/pull/1492) | 2026-10-02 |
+| [Juneo-Lab/decision-forge](https://github.com/Juneo-Lab/decision-forge) | 804 | [#88 Reject non-array events and targets files with a one-line error](https://github.com/Juneo-Lab/decision-forge/pull/88) | 2026-11-22 |
 | [pytest-dev/pyfakefs](https://github.com/pytest-dev/pyfakefs) | 758 | [#1343 Check permissions and length in fake os.truncate and os.ftruncate](https://github.com/pytest-dev/pyfakefs/pull/1343) | 2026-11-12 |
 | [pytest-dev/pyfakefs](https://github.com/pytest-dev/pyfakefs) | 758 | [#1344 Fail renaming a file to or from a path with a trailing separator](https://github.com/pytest-dev/pyfakefs/pull/1344) | 2026-11-07 |
-| [Juneo-Lab/decision-forge](https://github.com/Juneo-Lab/decision-forge) | 716 | [#88 Reject non-array events and targets files with a one-line error](https://github.com/Juneo-Lab/decision-forge/pull/88) | 2026-11-22 |
 | [joblib/loky](https://github.com/joblib/loky) | 633 | [#668 Report os.pipe() errors from Popen._launch instead of UnboundLocalError](https://github.com/joblib/loky/pull/668) | 2026-09-30 |
-| [microsoft/semantic-link-labs](https://github.com/microsoft/semantic-link-labs) | 604 | [#1368 Read the JSON body in get_published/staging_spark_compute](https://github.com/microsoft/semantic-link-labs/pull/1368) | 2026-11-16 |
+| [microsoft/semantic-link-labs](https://github.com/microsoft/semantic-link-labs) | 607 | [#1368 Read the JSON body in get_published/staging_spark_compute](https://github.com/microsoft/semantic-link-labs/pull/1368) | 2026-11-16 |
 | [GoogleCloudPlatform/professional-services-data-validator](https://github.com/GoogleCloudPlatform/professional-services-data-validator) | 539 | [#1896 fix: Detect NOT NULL columns in Spanner schema validation](https://github.com/GoogleCloudPlatform/professional-services-data-validator/pull/1896) | 2026-11-19 |
-| [cunla/fakeredis-py](https://github.com/cunla/fakeredis-py) | 472 | [#594 fix(geo): report a missing member in *BYMEMBER searches instead of crashing](https://github.com/cunla/fakeredis-py/pull/594) | 2026-09-30 |
-| [cunla/fakeredis-py](https://github.com/cunla/fakeredis-py) | 472 | [#593 fix(bitmap): pad BITOP operands and treat missing keys as empty](https://github.com/cunla/fakeredis-py/pull/593) | 2026-09-30 |
+| [cunla/fakeredis-py](https://github.com/cunla/fakeredis-py) | 474 | [#594 fix(geo): report a missing member in *BYMEMBER searches instead of crashing](https://github.com/cunla/fakeredis-py/pull/594) | 2026-09-30 |
+| [cunla/fakeredis-py](https://github.com/cunla/fakeredis-py) | 474 | [#593 fix(bitmap): pad BITOP operands and treat missing keys as empty](https://github.com/cunla/fakeredis-py/pull/593) | 2026-09-30 |
 | [celery/billiard](https://github.com/celery/billiard) | 437 | [#466 Raise ValueError when using a closed Queue](https://github.com/celery/billiard/pull/466) | 2026-09-30 |
 | [celery/billiard](https://github.com/celery/billiard) | 437 | [#467 Refuse to close a Process that is still running](https://github.com/celery/billiard/pull/467) | 2026-09-30 |
 | [celery/billiard](https://github.com/celery/billiard) | 437 | [#465 Reject a non-positive maxtasksperchild in Pool](https://github.com/celery/billiard/pull/465) | 2026-09-30 |
 | [rodrigo-arenas/Sklearn-genetic-opt](https://github.com/rodrigo-arenas/Sklearn-genetic-opt) | 398 | [#404 docs: point the examples npm scripts at build_docs.py](https://github.com/rodrigo-arenas/Sklearn-genetic-opt/pull/404) | 2026-11-14 |
 | [weaviate/weaviate-python-client](https://github.com/weaviate/weaviate-python-client) | 231 | [#2104 Fix event-loop-blocking `time.sleep` in async `wait_for_weaviate`](https://github.com/weaviate/weaviate-python-client/pull/2104) | 2026-07-27 |
-| [mercari/pipeline](https://github.com/mercari/pipeline) | 79 | [#122 fix: correct millis-to-micros conversion for Avro timestamp-millis in Document conversion](https://github.com/mercari/pipeline/pull/122) | 2026-08-16 |
-| [mercari/pipeline](https://github.com/mercari/pipeline) | 79 | [#119 fix: preserve microsecond precision for Avro timestamp-micros in JDBC…](https://github.com/mercari/pipeline/pull/119) | 2026-08-05 |
+| [mercari/pipeline](https://github.com/mercari/pipeline) | 78 | [#122 fix: correct millis-to-micros conversion for Avro timestamp-millis in Document conversion](https://github.com/mercari/pipeline/pull/122) | 2026-08-16 |
+| [mercari/pipeline](https://github.com/mercari/pipeline) | 78 | [#119 fix: preserve microsecond precision for Avro timestamp-micros in JDBC…](https://github.com/mercari/pipeline/pull/119) | 2026-08-05 |
 | [phasespace-labs/palinode](https://github.com/phasespace-labs/palinode) | 46 | [#132 Do not overwrite an unrelated memory on a derived-slug collision](https://github.com/phasespace-labs/palinode/pull/132) | 2026-08-22 |
 | [apache/maven-source-plugin](https://github.com/apache/maven-source-plugin) | 36 | [#320 Fail the aggregate goal for non-POM packaging](https://github.com/apache/maven-source-plugin/pull/320) | 2026-09-27 |
 | [apache/maven-source-plugin](https://github.com/apache/maven-source-plugin) | 36 | [#318 Assert the source archive itself is absent in testNoSources](https://github.com/apache/maven-source-plugin/pull/318) | 2026-08-05 |
-| [apache/maven-help-plugin](https://github.com/apache/maven-help-plugin) | 28 | [#424 Fix #393: stop reading LATEST from the deprecated Artifact constant](https://github.com/apache/maven-help-plugin/pull/424) | 2026-08-20 |
+| [apache/maven-help-plugin](https://github.com/apache/maven-help-plugin) | 29 | [#424 Fix #393: stop reading LATEST from the deprecated Artifact constant](https://github.com/apache/maven-help-plugin/pull/424) | 2026-08-20 |
 | [apache/maven-shared-jar](https://github.com/apache/maven-shared-jar) | 3 | [#165 Return the file hash that was just computed instead of null](https://github.com/apache/maven-shared-jar/pull/165) | 2026-09-19 |
 
 ## Under review
@@ -101,7 +101,6 @@ Pull requests I've had merged into other people's projects, reviewed and merged 
 | [apache/maven-shared-jar](https://github.com/apache/maven-shared-jar) | [#166 Close the JarFile when JarAnalyzer's constructor fails](https://github.com/apache/maven-shared-jar/pull/166) | 2026-08-18 |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | [#34711 fix(alerting): populate Key/Team Alias in hanging-request Slack alert](https://github.com/BerriAI/litellm/pull/34711) | 2026-07-26 |
 | [dask/dask](https://github.com/dask/dask) | [#12482 Preserve extension dtype in str.split(expand=True) (fixes #11884)](https://github.com/dask/dask/pull/12482) | 2026-07-01 |
-| [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | [#1342 fix: avoid blocking the event loop during OAuth token exchange](https://github.com/khoj-ai/khoj/pull/1342) | 2026-06-12 |
 | [jina-ai/serve](https://github.com/jina-ai/serve) | [#6243 fix: use await asyncio.sleep instead of blocking time.sleep in async voter retry](https://github.com/jina-ai/serve/pull/6243) | 2026-06-12 |
 | [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas) | [#2757 Replace deprecated asyncio.get_event_loop() with get_running_loop()](https://github.com/vibrantlabsai/ragas/pull/2757) | 2026-06-01 |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | [#8183 fix: retain async trace-export tasks and use get_running_loop in span exporter](https://github.com/agno-agi/agno/pull/8183) | 2026-05-31 |
@@ -109,4 +108,4 @@ Pull requests I've had merged into other people's projects, reviewed and merged 
 | [huggingface/datasets](https://github.com/huggingface/datasets) | [#8223 DOC: document missing save_infos and max_depth parameters](https://github.com/huggingface/datasets/pull/8223) | 2026-05-27 |
 | [meta-pytorch/torchtune](https://github.com/meta-pytorch/torchtune) | [#2964 fix(logging): use RANK env var in log_rank_zero before dist init](https://github.com/meta-pytorch/torchtune/pull/2964) | 2026-05-22 |
 
-<sub>Updated 2026-12-14 from the GitHub API by `update.py`.</sub>
+<sub>Updated 2026-12-21 from the GitHub API by `update.py`.</sub>
