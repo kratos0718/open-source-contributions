@@ -2,14 +2,14 @@
 
 Pull requests I've had merged into other people's projects, reviewed and merged by their maintainers.
 
-**55 merged PRs** across **33 organizations** and **39 repositories** with **498.7k** combined GitHub stars.
+**56 merged PRs** across **34 organizations** and **40 repositories** with **505k** combined GitHub stars.
 
 ## Merged
 
 | Project | Stars | Pull request | Merged |
 |---|---|---|---|
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 85.1k | [#6135 fix: avoid blocking the event loop with time.sleep in async load_checkpoint](https://github.com/unslothai/unsloth/pull/6135) | 2026-06-11 |
-| [mem0ai/mem0](https://github.com/mem0ai/mem0) | 70.9k | [#5302 fix: replace mutable default arguments with `None` sentinels (B006)](https://github.com/mem0ai/mem0/pull/5302) | 2026-06-04 |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 85.2k | [#6135 fix: avoid blocking the event loop with time.sleep in async load_checkpoint](https://github.com/unslothai/unsloth/pull/6135) | 2026-06-11 |
+| [mem0ai/mem0](https://github.com/mem0ai/mem0) | 71k | [#5302 fix: replace mutable default arguments with `None` sentinels (B006)](https://github.com/mem0ai/mem0/pull/5302) | 2026-06-04 |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43.6k | [#8186 fix: use async Attachment.read() instead of blocking requests.get in Discord client](https://github.com/agno-agi/agno/pull/8186) | 2026-06-01 |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43.6k | [#8161 fix: close audio file handle in `OpenAITools.transcribe_audio` (resource leak)](https://github.com/agno-agi/agno/pull/8161) | 2026-06-01 |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43.6k | [#8158 fix: replace blocking `time.sleep` with `await asyncio.sleep` in `_async_create_collection_and_scope`](https://github.com/agno-agi/agno/pull/8158) | 2026-05-30 |
@@ -30,6 +30,7 @@ Pull requests I've had merged into other people's projects, reviewed and merged 
 | [ogx-ai/ogx](https://github.com/ogx-ai/ogx) | 8.5k | [#6226 fix(vector_stores): finish in-flight expired file batch cleanup on provider shutdown](https://github.com/ogx-ai/ogx/pull/6226) | 2026-11-06 |
 | [MagicStack/asyncpg](https://github.com/MagicStack/asyncpg) | 8.1k | [#1373 Remove the query logger when the query_logger() block raises](https://github.com/MagicStack/asyncpg/pull/1373) | 2026-09-29 |
 | [TagStudioDev/TagStudio](https://github.com/TagStudioDev/TagStudio) | 7.4k | [#1566 fix: decode UTF-8 text previews as UTF-8](https://github.com/TagStudioDev/TagStudio/pull/1566) | 2026-11-13 |
+| [uber/causalml](https://github.com/uber/causalml) | 6.1k | [#1155 Restore the causal forest's state after predict(with_outcomes=True)](https://github.com/uber/causalml/pull/1155) | 2026-12-25 |
 | [huggingface/huggingface_hub](https://github.com/huggingface/huggingface_hub) | 4.2k | [#4289 [Docs] Document missing parameters in lfs, hf_file_system, and repocard_data](https://github.com/huggingface/huggingface_hub/pull/4289) | 2026-05-28 |
 | [celery/kombu](https://github.com/celery/kombu) | 3.2k | [#2683 Don't mask open errors in the filesystem transport](https://github.com/celery/kombu/pull/2683) | 2026-09-30 |
 | [celery/kombu](https://github.com/celery/kombu) | 3.2k | [#2680 Track unacked Kafka messages per QoS instance](https://github.com/celery/kombu/pull/2680) | 2026-09-30 |
@@ -68,6 +69,8 @@ Pull requests I've had merged into other people's projects, reviewed and merged 
 
 | Project | Pull request | Opened |
 |---|---|---|
+| [thu-ml/tianshou](https://github.com/thu-ml/tianshou) | [#1411 Keep NPG and TRPO finite when a batch gives no policy gradient or has one transition](https://github.com/thu-ml/tianshou/pull/1411) | 2026-12-24 |
+| [thu-ml/tianshou](https://github.com/thu-ml/tianshou) | [#1410 Average absolute critic TD errors for replay priorities in SAC, TD3 and REDQ](https://github.com/thu-ml/tianshou/pull/1410) | 2026-12-24 |
 | [heizaheiza/Charles-mcp](https://github.com/heizaheiza/Charles-mcp) | [#24 fix: limit mcp to 1.x so a fresh install starts](https://github.com/heizaheiza/Charles-mcp/pull/24) | 2026-12-24 |
 | [concierge-hq/concierge](https://github.com/concierge-hq/concierge) | [#112 Limit mcp to 1.x so import concierge works on a fresh install](https://github.com/concierge-hq/concierge/pull/112) | 2026-12-24 |
 | [PatrikFehrenbach/h1-brain](https://github.com/PatrikFehrenbach/h1-brain) | [#8 Limit mcp to 1.x so a fresh install starts](https://github.com/PatrikFehrenbach/h1-brain/pull/8) | 2026-12-24 |
@@ -82,7 +85,6 @@ Pull requests I've had merged into other people's projects, reviewed and merged 
 | [thu-ml/tianshou](https://github.com/thu-ml/tianshou) | [#1399 Copy running statistics of normalization layers to target networks](https://github.com/thu-ml/tianshou/pull/1399) | 2026-12-23 |
 | [pyro-ppl/pyro](https://github.com/pyro-ppl/pyro) | [#3560 Fix out of bounds index in SMCFilter resampling](https://github.com/pyro-ppl/pyro/pull/3560) | 2026-12-23 |
 | [pyro-ppl/pyro](https://github.com/pyro-ppl/pyro) | [#3559 Fix covariance returned by GammaGaussianHMM.filter()](https://github.com/pyro-ppl/pyro/pull/3559) | 2026-12-23 |
-| [uber/causalml](https://github.com/uber/causalml) | [#1155 Restore the causal forest's state after predict(with_outcomes=True)](https://github.com/uber/causalml/pull/1155) | 2026-12-22 |
 | [lmcinnes/umap](https://github.com/lmcinnes/umap) | [#1415 Keep edges missing from the right model in UMAP set difference](https://github.com/lmcinnes/umap/pull/1415) | 2026-12-22 |
 | [dmlc/xgboost](https://github.com/dmlc/xgboost) | [#13028 [metric] Fix gamma deviance for small labels](https://github.com/dmlc/xgboost/pull/13028) | 2026-12-22 |
 | [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers) | [#4688 Support StaticEmbedding models in GISTEmbedLoss](https://github.com/huggingface/sentence-transformers/pull/4688) | 2026-12-22 |
@@ -126,4 +128,4 @@ Pull requests I've had merged into other people's projects, reviewed and merged 
 | [huggingface/datasets](https://github.com/huggingface/datasets) | [#8223 DOC: document missing save_infos and max_depth parameters](https://github.com/huggingface/datasets/pull/8223) | 2026-05-27 |
 | [meta-pytorch/torchtune](https://github.com/meta-pytorch/torchtune) | [#2964 fix(logging): use RANK env var in log_rank_zero before dist init](https://github.com/meta-pytorch/torchtune/pull/2964) | 2026-05-22 |
 
-<sub>Updated 2026-12-24 from the GitHub API by `update.py`.</sub>
+<sub>Updated 2026-12-25 from the GitHub API by `update.py`.</sub>
